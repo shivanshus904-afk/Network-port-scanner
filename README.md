@@ -61,9 +61,27 @@ No external dependencies required!
 - [ ] OS fingerprinting
 - [ ] Scan scheduling / cron support
 
+## 💡 What I Learned
+
+- Learned how ports work in networking
+- Understood how services run on different ports
+- Gained basic knowledge of network security concepts
+
+## 🚧 Challenges Faced
+
+- Understanding how socket connections work
+- Handling timeouts for closed ports
+- Improving scanning speed for multiple ports
+
+## Future Improvements
+
+- Add multi-threading for faster scanning
+- Detect services running on ports
+- Add GUI for better usability
+
 ## 📄 License
 
 MIT License
 
 ---
-*Built as part of my Cybersecurity & Cloud Computing portfolio*
+*Built while learning cybersecurity and cloud concepts*
